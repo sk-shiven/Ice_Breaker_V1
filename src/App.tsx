@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Screen, GameMode, Persona, Category, Question, SessionStats, Player } from './types';
 import { generateQuestions, generateRoomCode } from './utils/questionGenerator';
 import { LobbyScreen } from './components/LobbyScreen';
@@ -21,7 +21,7 @@ export default function App() {
     setSelectedPersona(persona);
     setSelectedCategory(category);
     setPlayerName(name || 'Player');
-    
+
     // Generate initial questions
     const newQuestions = generateQuestions(persona, category, 20);
     setQuestions(newQuestions);
